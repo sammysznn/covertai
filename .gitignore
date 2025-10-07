@@ -1,0 +1,13 @@
+node_modules
+.pnpm-store
+pnpm-lock.yaml
+.DS_Store
+.env
+apps/**/dist
+apps/**/.vite
+apps/**/coverage
+packages/**/dist
+edge/**/dist
+edge/**/.wrangler
+.vscode
+.idea
